@@ -1,0 +1,18 @@
+{
+  "site": "ayutyas",
+  "industry": "healer",
+  "style": {
+    "primary": "#101 Luxury Editorial",
+    "supporting": ["#16 3D / Spatial UI"],
+    "layout": ["#62 Asymmetric Grid Design"],
+    "interaction": ["#72 Scroll-Triggered Animation Design"]
+  },
+  "fonts": ["Forum"],
+  "palette": ["#b99b62", "#713f32", "#f6f0e7"],
+  "hero": "editorial split with oversized left-aligned type, tall arched tarot photograph and two offset cropped practice images",
+  "sections": ["asymmetric editorial hero", "interactive service switcher", "full-bleed retreat split", "dark video portrait story", "3D tarot card draw", "three-frame location gallery", "large-quote testimonial slider", "compact contact close"],
+  "motifs": ["geometric eye mandala from the original Ayutyas logo"],
+  "components": ["ServiceSwitcher", "TarotDraw", "TestimonialSlider"],
+  "header": "sticky ivory, original logo left, sentence-case navigation right",
+  "footer": "compact umber with aligned contact and internal links"
+}

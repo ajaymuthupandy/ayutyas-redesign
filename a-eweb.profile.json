@@ -1,0 +1,35 @@
+{
+  "site": "ayutyas",
+  "originalUrl": "https://ayutyas.com",
+  "originalDomain": "ayutyas.com",
+  "siteType": "single-page",
+  "industry": "healer",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Forum", "allowed": ["Forum"], "maxFamilies": 1 },
+  "colours": { "brand": ["#b99b62", "#713f32"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": true, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#101 Luxury Editorial",
+    "supporting": ["#16 3D / Spatial UI"],
+    "layout": ["#62 Asymmetric Grid Design"],
+    "interaction": ["#72 Scroll-Triggered Animation Design"]
+  },
+  "notes": [
+    "Original logo, imagery, tarot card back, Tyas video and Forum font downloaded from ayutyas.com.",
+    "Keep the original two-row header with contact bar, star-marked dropdown navigation and mobile hamburger.",
+    "Use Forum in normal style throughout; do not use italics or additional font families.",
+    "Keep sections content-rich and interactive without creating empty bands or pinned motion."
+  ]
+}
